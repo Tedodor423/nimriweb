@@ -8,6 +8,15 @@ layout: 'layouts/theo/projects.html'
 
 ->also recommend to look through my [cv](/cv) for a more comprehensive list
 
+## Currently
+**President of the [Oxford SynBio Society](https://oxfordsynbio.github.io/)** and organising major events as a committee member of **Oxford Neurotech** and the **Oxford Czech & Slovak Society**. Doing research in **computational immunology** and other fields that combine clinical and computational work (including many hackathons).
+
+Co-founded and led Oxford's iGEM 2026 team: **[NECTAR](https://2026.igem.wiki/oxford/)**, which achieved the University's best-ever result in the competition (more under Research below).
+
+Also co-founded:
+- **[Oxbridge Stipendium](https://oxbridgestipendium.org)**, a scholarship programme that has raised over £250k
+- **[SenseTies](https://senseties.com)**, a platform for neurodivergent children who experience sensory overload
+
 ## General utility
 *(stuff a lot of people ask me about)*
 - Learn how to **fundraise 300K for your studies abroad like me**: [Fundraising Guide](/projects/fundraising)
