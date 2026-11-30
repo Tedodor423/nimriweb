@@ -7,11 +7,11 @@ text:
         # Hi, I'm **Theo**
 
     bio: |
-        I'm studying **Biomedical Sciences @ Oxford&nbsp;University** thanks to the support of my generous [sponsors](/sponsors/). Before Oxford, I studied clinical medicine and computer science at two universities at the same time.
+        I'm currently studying **Biomedical Sciences @ Oxford&nbsp;University** thanks to the support of my generous [sponsors](/sponsors/). Before Oxford, I studied clinical medicine and computer science (simultaneously) in Czechia, and before that did a lot of high school projects and ran a nonprofit.
 
-        I'm **President of the Oxford SynBio Society** and organise major events with **Oxford Neurotech** and the **Oxford Czech & Slovak Society**. My research is in **computational immunology** and other fields that combine clinical and computational work.
+        I'm **President of the [Oxford SynBio Society](https://oxfordsynbio.github.io/)** and organise major events as a committee member of **Oxford Neurotech** and the **Oxford Czech & Slovak Society**. I do research in **computational immunology** and other fields that combine clinical and computational work (including many hackathons).
 
-        **Oxford iGEM 2026: [NECTAR](https://2026.igem.wiki/oxford/)**. I co-founded and led Oxford's iGEM team, which achieved the University's best-ever result in the competition.
+        I co-founded and led Oxford's iGEM 2026 team: **[NECTAR](https://2026.igem.wiki/oxford/)**, which achieved the University's best-ever result in the competition.
 
         ![Oxford iGEM 2026 team holding Theo up](/assets/projects/igem-team.jpg|500)
 
