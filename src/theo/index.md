@@ -16,6 +16,7 @@ text:
         Check out my CV in [English](/assets/Nimrichtr_CV_EN.pdf) or [Czech](/assets/Nimrichtr_CV_CZ.pdf) for a broad overview, or **browse through some [projects](/projects)** I did and find cool.
 
         #### talks/interviews/articles
+        2026-12-03: Oxford University: iGEM award \[[article](https://www.ox.ac.uk/news/2026-12-03-oxford-undergraduates-win-international-award-for-research-to-protect-honeybees)\]<br>
         2026-11-27: LMH: iGEM award \[[article](https://www.lmh.ox.ac.uk/news/lmh-students-win-international-genetic-engineering-award)\]<br>
         2026-11-19: Pátečníci: Genetika a včelařství \[[lecture](https://www.youtube.com/watch?v=LXXIs9na4k4)\]<br>
         2026-07-10: DVTV: Studium na Oxfordu \[[interview](https://www.dvtv.cz/videos/studium-na-oxfordu-stoji-skoro-dva-miliony-rocne-dostat-se-tam-je-jen-polovina-uspechu-boj-zacal-az-po-prijeti-rika-nimrichtr-4282de23)\]<br>
